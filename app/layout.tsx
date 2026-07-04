@@ -20,7 +20,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://your-domain.vercel.app"),
+  metadataBase: new URL("https://simplyalgo.vercel.app/"),
   title: {
     default: "Simply Algo — See how it works",
     template: "%s — Simply Algo",

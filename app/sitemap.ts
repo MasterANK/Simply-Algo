@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://your-domain.vercel.app";
+  const base = "https://simplyalgo.vercel.app/";
   const routes = ["", "/cron", "/bitwise", "/big-o", "/regex"];
   return routes.map((route) => ({
     url: `${base}${route}`,
